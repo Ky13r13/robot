@@ -7,3 +7,4 @@ useful.txt
 
 __pycache__/
 *.pyc
+secrets.py

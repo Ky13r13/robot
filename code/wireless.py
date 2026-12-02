@@ -1,10 +1,5 @@
 import network
-
-
-SSID = "RobotNetwork"
-PASSWORD = "897t387g8A*&^WGC"
-
-
+from secrets import SSID, PASSWORD
 
 
 
